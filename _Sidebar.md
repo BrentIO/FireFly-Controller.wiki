@@ -1,3 +1,3 @@
 [Home](../)
 
-[Hardware](hardware.md)
+[Hardware](hardware)
