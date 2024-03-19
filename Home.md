@@ -1,8 +1,16 @@
 FireFly Controller is an Arduino-based low-voltage lighting controller.  It features two main applications contained within this repository, the Hardware Registration and Configuration application, and the main Controller application.  High-quality software-defined lighting for the home and small business is the way of the future, and this project aims to democratize reliable, high-quality controls at an affordable pricepoint.  Similar commercial applications, while fancier, can add 5-10% to a new project cost compared to traditional lighting controls.
 
 
-# Hardware Reference Designs
-TODO: Upload final GERBER files.
+# Hardware
+
+The hardware consists of a custom PCB with RJ45 inputs for FireFly clients, Ethernet controller, OLED display, front panel selection button, and outputs.  An ESP32 is the core computing module.
+
+Additional information about the hardware can be found on the [hardware page](hardare.md).
+
+## Reference Designs
+TODO:
+- [ ] Upload final GERBER files
+- [ ] Upload final schematics
 
 
 # Hardware Registration and Configuration
